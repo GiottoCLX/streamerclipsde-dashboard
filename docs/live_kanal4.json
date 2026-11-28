@@ -23,6 +23,11 @@
     "t": "2026-11-28T13:05:25",
     "text": "Claude in Chrome nicht verbunden – kein Post möglich, bereite trotzdem Clips vor",
     "kind": "warn"
+   },
+   {
+    "t": "2026-11-28T13:05:29",
+    "text": "Vorrat 0 von 2 – suche Clips der letzten 24 Stunden",
+    "kind": "step"
    }
   ]
  },
@@ -1033,7 +1038,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T13:05:25",
+ "updated": "2026-11-28T13:05:29",
  "channel": "kanal4",
  "check": {
   "t": "2026-11-28T13:04:53",
