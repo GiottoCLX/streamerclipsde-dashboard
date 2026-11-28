@@ -8,6 +8,11 @@
     "t": "2026-11-28T14:09:18",
     "text": "Lauf gestartet, neueste Regeln geladen",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T14:09:34",
+    "text": "Prüfe, ob jetzt gepostet werden darf",
+    "kind": "step"
    }
   ]
  },
@@ -978,7 +983,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T14:09:18",
+ "updated": "2026-11-28T14:09:34",
  "last_summary": "Kein Post (Chrome nicht verbunden); 2 Shorts bereit: Monte fehlerfrei-Crash (Note 8), Monte Nicht sterben (Note 7)",
  "channel": "kanal1",
  "check": {
