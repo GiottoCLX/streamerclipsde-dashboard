@@ -18,6 +18,11 @@
     "t": "2026-11-28T12:53:58",
     "text": "Posten erlaubt (14,7 h seit letztem Post), Vorrat leer – suche zuerst neue Clips (24 h)",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T12:56:45",
+    "text": "24 h gesichtet (58 Clips) – teste Monte  fehlerfrei und tiger attack im Bild",
+    "kind": "step"
    }
   ]
  },
@@ -998,7 +1003,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T12:53:58",
+ "updated": "2026-11-28T12:56:45",
  "last_summary": "Kein Post (außerhalb 06-24 Uhr); Festival-Story 3012 Aufrufe/57 % angesehen; alle Suchstufen ohne Note-7-Clip, Vorrat 0 – nächster Lauf sucht weiter",
  "channel": "kanal1",
  "check": {
