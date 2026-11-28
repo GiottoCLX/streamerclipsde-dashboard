@@ -18,6 +18,11 @@
     "t": "2026-11-28T13:05:01",
     "text": "Posten erlaubt (828 Min. seit letztem Post) – prüfe Vorrat und Zahlen",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T13:05:25",
+    "text": "Claude in Chrome nicht verbunden – kein Post möglich, bereite trotzdem Clips vor",
+    "kind": "warn"
    }
   ]
  },
@@ -1028,7 +1033,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T13:05:01",
+ "updated": "2026-11-28T13:05:25",
  "channel": "kanal4",
  "check": {
   "t": "2026-11-28T13:04:53",
