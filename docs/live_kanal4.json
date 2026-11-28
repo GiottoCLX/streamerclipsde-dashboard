@@ -8,6 +8,11 @@
     "t": "2026-11-28T13:04:21",
     "text": "Lauf gestartet, neueste Regeln geladen",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T13:04:49",
+    "text": "Prüfe, ob jetzt gepostet werden darf",
+    "kind": "step"
    }
   ]
  },
@@ -1018,7 +1023,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T13:04:21",
+ "updated": "2026-11-28T13:04:49",
  "channel": "kanal4",
  "check": {
   "t": "2026-11-27T23:09:59",
