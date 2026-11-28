@@ -33,6 +33,11 @@
     "t": "2026-11-28T12:59:44",
     "text": "Lade Short hoch: Monte –  Merkt ihr wie gut ich fahre?",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T13:00:46",
+    "text": "Chrome-Erweiterung nicht verbunden (2 Versuche) – kein Post, Short bleibt im Vorrat",
+    "kind": "warn"
    }
   ]
  },
@@ -1013,7 +1018,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T12:59:44",
+ "updated": "2026-11-28T13:00:46",
  "last_summary": "Kein Post (außerhalb 06-24 Uhr); Festival-Story 3012 Aufrufe/57 % angesehen; alle Suchstufen ohne Note-7-Clip, Vorrat 0 – nächster Lauf sucht weiter",
  "channel": "kanal1",
  "check": {
