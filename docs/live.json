@@ -13,6 +13,11 @@
     "t": "2026-11-28T14:09:34",
     "text": "Prüfe, ob jetzt gepostet werden darf",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T14:09:45",
+    "text": "Posten erlaubt – bereite Upload vor (Warteschlange)",
+    "kind": "step"
    }
   ]
  },
@@ -983,7 +988,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T14:09:38",
+ "updated": "2026-11-28T14:09:45",
  "last_summary": "Kein Post (Chrome nicht verbunden); 2 Shorts bereit: Monte fehlerfrei-Crash (Note 8), Monte Nicht sterben (Note 7)",
  "channel": "kanal1",
  "check": {
