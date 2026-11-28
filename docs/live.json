@@ -28,6 +28,11 @@
     "t": "2026-11-28T14:10:43",
     "text": "Zahlen auswerten (Aufrufe über API)",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T14:10:53",
+    "text": "Vorrat prüfen (2 fertige Shorts, beide frisch)",
+    "kind": "step"
    }
   ]
  },
@@ -998,7 +1003,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T14:10:43",
+ "updated": "2026-11-28T14:10:53",
  "last_summary": "Kein Post (Chrome nicht verbunden); 2 Shorts bereit: Monte fehlerfrei-Crash (Note 8), Monte Nicht sterben (Note 7)",
  "channel": "kanal1",
  "check": {
