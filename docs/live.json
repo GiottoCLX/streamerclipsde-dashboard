@@ -33,6 +33,11 @@
     "t": "2026-11-28T14:10:53",
     "text": "Vorrat prüfen (2 fertige Shorts, beide frisch)",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T14:11:01",
+    "text": "Vorrat voll (2/2) – keine neue Suche nötig; Abschluss: Log und Dashboard",
+    "kind": "step"
    }
   ]
  },
@@ -1003,7 +1008,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T14:10:53",
+ "updated": "2026-11-28T14:11:01",
  "last_summary": "Kein Post (Chrome nicht verbunden); 2 Shorts bereit: Monte fehlerfrei-Crash (Note 8), Monte Nicht sterben (Note 7)",
  "channel": "kanal1",
  "check": {
