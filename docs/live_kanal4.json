@@ -38,6 +38,11 @@
     "t": "2026-11-28T13:10:57",
     "text": "2 Kandidaten (24 h) verworfen – suche Clips der letzten 7 Tage",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T13:13:06",
+    "text": "7 Tage ohne Note 7 (GTA-6-Material) – suche Clips der letzten 30 Tage",
+    "kind": "step"
    }
   ]
  },
@@ -1048,7 +1053,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T13:10:57",
+ "updated": "2026-11-28T13:13:06",
  "channel": "kanal4",
  "check": {
   "t": "2026-11-28T13:04:53",
