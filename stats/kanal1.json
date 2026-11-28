@@ -225,13 +225,20 @@
     "views": 606,
     "likes": 5,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 72.5,
+    "views": 606,
+    "likes": 5,
+    "comments": 0
    }
   ],
   "views": 606,
   "likes": 5,
   "comments": 0,
-  "age_h": 59.6,
-  "views_per_h": 10.2,
+  "age_h": 72.5,
+  "views_per_h": 8.4,
   "like_rate": 0.8,
   "experiment": null,
   "clip_title": "häuser",
@@ -463,13 +470,20 @@
     "views": 1449,
     "likes": 36,
     "comments": 2
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 72.5,
+    "views": 1450,
+    "likes": 36,
+    "comments": 2
    }
   ],
-  "views": 1449,
+  "views": 1450,
   "likes": 36,
   "comments": 2,
-  "age_h": 59.6,
-  "views_per_h": 24.3,
+  "age_h": 72.5,
+  "views_per_h": 20.0,
   "like_rate": 2.5,
   "experiment": null,
   "clip_title": "wie war neuseeland",
@@ -700,13 +714,20 @@
     "views": 15,
     "likes": 1,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 72.5,
+    "views": 15,
+    "likes": 1,
+    "comments": 0
    }
   ],
   "views": 15,
   "likes": 1,
   "comments": 0,
-  "age_h": 59.6,
-  "views_per_h": 0.3,
+  "age_h": 72.5,
+  "views_per_h": 0.2,
   "like_rate": 6.7,
   "experiment": null,
   "clip_title": "Sound ist schlecht",
@@ -937,14 +958,21 @@
     "views": 13,
     "likes": 1,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 72.5,
+    "views": 14,
+    "likes": 1,
+    "comments": 0
    }
   ],
-  "views": 13,
+  "views": 14,
   "likes": 1,
   "comments": 0,
-  "age_h": 59.6,
+  "age_h": 72.5,
   "views_per_h": 0.2,
-  "like_rate": 7.7,
+  "like_rate": 7.1,
   "experiment": null,
   "clip_title": "Monte verprügelt schradin",
   "design": "v1"
@@ -1174,12 +1202,19 @@
     "views": 2,
     "likes": 1,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 72.5,
+    "views": 2,
+    "likes": 1,
+    "comments": 0
    }
   ],
   "views": 2,
   "likes": 1,
   "comments": 0,
-  "age_h": 59.6,
+  "age_h": 72.5,
   "views_per_h": 0.0,
   "like_rate": 50.0,
   "experiment": null,
@@ -1412,13 +1447,20 @@
     "views": 354,
     "likes": 3,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 73.1,
+    "views": 354,
+    "likes": 3,
+    "comments": 0
    }
   ],
   "views": 354,
   "likes": 3,
   "comments": 0,
-  "age_h": 60.3,
-  "views_per_h": 5.9,
+  "age_h": 73.1,
+  "views_per_h": 4.8,
   "like_rate": 0.8,
   "experiment": null,
   "clip_title": "trymacs platzt",
@@ -1649,12 +1691,19 @@
     "views": 24,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 70.2,
+    "views": 26,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 24,
+  "views": 26,
   "likes": 0,
   "comments": 0,
-  "age_h": 57.4,
+  "age_h": 70.2,
   "views_per_h": 0.4,
   "like_rate": 0.0,
   "experiment": null,
@@ -1886,12 +1935,19 @@
     "views": 7,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 70.2,
+    "views": 7,
+    "likes": 0,
+    "comments": 0
    }
   ],
   "views": 7,
   "likes": 0,
   "comments": 0,
-  "age_h": 57.4,
+  "age_h": 70.2,
   "views_per_h": 0.1,
   "like_rate": 0.0,
   "experiment": null,
@@ -2123,12 +2179,19 @@
     "views": 7,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 68.4,
+    "views": 7,
+    "likes": 0,
+    "comments": 0
    }
   ],
   "views": 7,
   "likes": 0,
   "comments": 0,
-  "age_h": 55.5,
+  "age_h": 68.4,
   "views_per_h": 0.1,
   "like_rate": 0.0,
   "experiment": null,
@@ -2349,12 +2412,19 @@
     "views": 11,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 66.8,
+    "views": 12,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 11,
+  "views": 12,
   "likes": 0,
   "comments": 0,
-  "age_h": 54.0,
+  "age_h": 66.8,
   "views_per_h": 0.2,
   "like_rate": 0.0
  },
@@ -2565,12 +2635,19 @@
     "views": 7,
     "likes": 1,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 64.8,
+    "views": 7,
+    "likes": 1,
+    "comments": 0
    }
   ],
   "views": 7,
   "likes": 1,
   "comments": 0,
-  "age_h": 52.0,
+  "age_h": 64.8,
   "views_per_h": 0.1,
   "like_rate": 14.3
  },
@@ -2774,12 +2851,19 @@
     "views": 6,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 63.9,
+    "views": 6,
+    "likes": 0,
+    "comments": 0
    }
   ],
   "views": 6,
   "likes": 0,
   "comments": 0,
-  "age_h": 51.1,
+  "age_h": 63.9,
   "views_per_h": 0.1,
   "like_rate": 0.0
  },
@@ -2795,12 +2879,12 @@
   "uploaded_at": "2026-11-26T14:10:56",
   "upload_hour": 14,
   "perf": {
-   "aufrufe": 2483.0,
-   "angesehen": 55.4,
-   "weggewischt": 44.6,
-   "avd": 9.4,
-   "likes": 12.0,
-   "checked_at": "2026-11-27T18:12"
+   "aufrufe": 3012.0,
+   "angesehen": 57.1,
+   "weggewischt": 42.9,
+   "avd": 9.6,
+   "likes": 13.0,
+   "checked_at": "2026-11-28T00:10"
   },
   "snapshots": [
    {
@@ -2928,14 +3012,21 @@
     "views": 2725,
     "likes": 13,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 46.8,
+    "views": 3110,
+    "likes": 13,
+    "comments": 0
    }
   ],
-  "views": 2725,
+  "views": 3110,
   "likes": 13,
   "comments": 0,
-  "age_h": 34.0,
-  "views_per_h": 80.2,
-  "like_rate": 0.5
+  "age_h": 46.8,
+  "views_per_h": 66.4,
+  "like_rate": 0.4
  },
  "nVhqt2NdSe4": {
   "dur": 33.3,
@@ -3074,12 +3165,19 @@
     "views": 9,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 44.8,
+    "views": 12,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 9,
+  "views": 12,
   "likes": 0,
   "comments": 0,
-  "age_h": 32.0,
+  "age_h": 44.8,
   "views_per_h": 0.3,
   "like_rate": 0.0
  },
@@ -3213,13 +3311,20 @@
     "views": 5,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 42.8,
+    "views": 12,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 5,
+  "views": 12,
   "likes": 0,
   "comments": 0,
-  "age_h": 30.0,
-  "views_per_h": 0.2,
+  "age_h": 42.8,
+  "views_per_h": 0.3,
   "like_rate": 0.0
  },
  "g_En7qeKFds": {
@@ -3346,13 +3451,20 @@
     "views": 51,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 40.8,
+    "views": 54,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 51,
+  "views": 54,
   "likes": 0,
   "comments": 0,
-  "age_h": 28.0,
-  "views_per_h": 1.8,
+  "age_h": 40.8,
+  "views_per_h": 1.3,
   "like_rate": 0.0
  },
  "UFU3n6p_JY8": {
@@ -3469,12 +3581,19 @@
     "views": 9,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 38.8,
+    "views": 10,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 9,
+  "views": 10,
   "likes": 0,
   "comments": 0,
-  "age_h": 26.0,
+  "age_h": 38.8,
   "views_per_h": 0.3,
   "like_rate": 0.0
  },
@@ -3546,14 +3665,21 @@
     "views": 1114,
     "likes": 11,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 24.6,
+    "views": 1263,
+    "likes": 11,
+    "comments": 0
    }
   ],
-  "views": 1114,
+  "views": 1263,
   "likes": 11,
   "comments": 0,
-  "age_h": 11.8,
-  "views_per_h": 94.8,
-  "like_rate": 1.0
+  "age_h": 24.6,
+  "views_per_h": 51.3,
+  "like_rate": 0.9
  },
  "PXMqwBGZRgk": {
   "dur": 33.8,
@@ -3616,13 +3742,20 @@
     "views": 2,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 22.7,
+    "views": 3,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 2,
+  "views": 3,
   "likes": 0,
   "comments": 0,
-  "age_h": 9.9,
-  "views_per_h": 0.2,
+  "age_h": 22.7,
+  "views_per_h": 0.1,
   "like_rate": 0.0
  },
  "9UHmXidU9Es": {
@@ -3678,13 +3811,20 @@
     "views": 11,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 20.7,
+    "views": 18,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 11,
+  "views": 18,
   "likes": 0,
   "comments": 0,
-  "age_h": 7.9,
-  "views_per_h": 1.4,
+  "age_h": 20.7,
+  "views_per_h": 0.9,
   "like_rate": 0.0
  },
  "CG_iSPUugaA": {
@@ -3727,13 +3867,20 @@
     "views": 2,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 18.8,
+    "views": 4,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 2,
+  "views": 4,
   "likes": 0,
   "comments": 0,
-  "age_h": 6.0,
-  "views_per_h": 0.3,
+  "age_h": 18.8,
+  "views_per_h": 0.2,
   "like_rate": 0.0
  },
  "FNEuxkAM31k": {
@@ -3769,13 +3916,20 @@
     "views": 0,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 16.8,
+    "views": 3,
+    "likes": 0,
+    "comments": 0
    }
   ],
-  "views": 0,
+  "views": 3,
   "likes": 0,
   "comments": 0,
-  "age_h": 4.0,
-  "views_per_h": 0.0,
+  "age_h": 16.8,
+  "views_per_h": 0.2,
   "like_rate": 0.0
  },
  "SmqPMytEmVs": {
@@ -3804,13 +3958,20 @@
     "views": 0,
     "likes": 0,
     "comments": 0
+   },
+   {
+    "t": "2026-11-28T13:00",
+    "age_h": 14.8,
+    "views": 3,
+    "likes": 1,
+    "comments": 0
    }
   ],
-  "views": 0,
-  "likes": 0,
+  "views": 3,
+  "likes": 1,
   "comments": 0,
-  "age_h": 2.0,
-  "views_per_h": 0.0,
-  "like_rate": 0.0
+  "age_h": 14.8,
+  "views_per_h": 0.2,
+  "like_rate": 33.3
  }
 }
