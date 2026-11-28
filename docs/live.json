@@ -48,6 +48,11 @@
     "t": "2026-11-28T13:00:59",
     "text": "Vorrat 1 von 2 – suche Clips der letzten 7 Tage",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T13:02:04",
+    "text": "Teste Monte  Nicht sterben ganz wichtig (7 Tage, 899 Views)",
+    "kind": "step"
    }
   ]
  },
@@ -1028,7 +1033,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T13:00:59",
+ "updated": "2026-11-28T13:02:04",
  "last_summary": "Kein Post (außerhalb 06-24 Uhr); Festival-Story 3012 Aufrufe/57 % angesehen; alle Suchstufen ohne Note-7-Clip, Vorrat 0 – nächster Lauf sucht weiter",
  "channel": "kanal1",
  "check": {
