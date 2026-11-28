@@ -28,6 +28,11 @@
     "t": "2026-11-28T12:59:00",
     "text": "Schneide Monte  Merkt ihr wie gut ich fahre? (Ansage → Crash, Note 8)",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T12:59:44",
+    "text": "Lade Short hoch: Monte –  Merkt ihr wie gut ich fahre?",
+    "kind": "step"
    }
   ]
  },
@@ -1008,7 +1013,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T12:59:00",
+ "updated": "2026-11-28T12:59:44",
  "last_summary": "Kein Post (außerhalb 06-24 Uhr); Festival-Story 3012 Aufrufe/57 % angesehen; alle Suchstufen ohne Note-7-Clip, Vorrat 0 – nächster Lauf sucht weiter",
  "channel": "kanal1",
  "check": {
