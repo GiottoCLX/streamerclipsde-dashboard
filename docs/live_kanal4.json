@@ -33,6 +33,11 @@
     "t": "2026-11-28T13:08:03",
     "text": "Teste StableRonaldo Schere-Stein-Papier um E-Scooter (24 h)",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T13:10:57",
+    "text": "2 Kandidaten (24 h) verworfen – suche Clips der letzten 7 Tage",
+    "kind": "step"
    }
   ]
  },
@@ -1043,7 +1048,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T13:08:03",
+ "updated": "2026-11-28T13:10:57",
  "channel": "kanal4",
  "check": {
   "t": "2026-11-28T13:04:53",
