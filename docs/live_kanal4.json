@@ -13,6 +13,11 @@
     "t": "2026-11-28T13:04:49",
     "text": "Prüfe, ob jetzt gepostet werden darf",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T13:05:01",
+    "text": "Posten erlaubt (828 Min. seit letztem Post) – prüfe Vorrat und Zahlen",
+    "kind": "step"
    }
   ]
  },
@@ -1023,7 +1028,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T13:04:53",
+ "updated": "2026-11-28T13:05:01",
  "channel": "kanal4",
  "check": {
   "t": "2026-11-28T13:04:53",
