@@ -13,6 +13,11 @@
     "t": "2026-11-28T12:53:43",
     "text": "Prüfe, ob jetzt gepostet werden darf",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-28T12:53:58",
+    "text": "Posten erlaubt (14,7 h seit letztem Post), Vorrat leer – suche zuerst neue Clips (24 h)",
+    "kind": "step"
    }
   ]
  },
@@ -993,7 +998,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-28T12:53:48",
+ "updated": "2026-11-28T12:53:58",
  "last_summary": "Kein Post (außerhalb 06-24 Uhr); Festival-Story 3012 Aufrufe/57 % angesehen; alle Suchstufen ohne Note-7-Clip, Vorrat 0 – nächster Lauf sucht weiter",
  "channel": "kanal1",
  "check": {
