@@ -1,77 +1,86 @@
 {
- "state": "running",
- "current": {
-  "title": "Lauf 10:46",
-  "started": "2026-11-30T10:46:50",
-  "steps": [
-   {
-    "t": "2026-11-30T10:46:50",
-    "text": "Lauf gestartet, neueste Regeln geladen",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:47:00",
-    "text": "Prüfe, ob jetzt gepostet werden darf",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:47:14",
-    "text": "Posten erlaubt – prüfe Vorrat und Browser-Verbindung",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:47:31",
-    "text": "Vorrat prüfen: 2 Shorts vom 28.11. sind ~46 h alt (> 36 h) – aussortieren",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:47:39",
-    "text": "Vorrat leer – suche Twitch-Clips der letzten 24 h",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:50:36",
-    "text": "Rendere 3 Kandidaten: Monte Unfallfrei, Monte Bitte nicht sterben, Niklas/Willy Trick",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:52:23",
-    "text": "24 h ohne 7+ (3 gerendert, verworfen) – suche letzte 7 Tage",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:53:57",
-    "text": "7 Tage: rendere Monte Mission-Fail und Aliens helfen Monte",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:55:34",
-    "text": "Fertig: Monte Backflip-Fail (Note 7) – lade über YouTube Studio hoch",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:58:43",
-    "text": "Gepostet (Weccpb6kYdI, öffentlich) – werte Zahlen aus",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T10:59:32",
-    "text": "Vorrat 0/2 – suche Clips der letzten 30 Tage",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T11:00:09",
-    "text": "30 Tage ohne 7+ – prüfe Top-Clips aller Zeiten",
-    "kind": "step"
-   },
-   {
-    "t": "2026-11-30T11:00:40",
-    "text": "Abschluss: Log, Dashboard",
-    "kind": "step"
-   }
-  ]
- },
+ "state": "idle",
+ "current": null,
  "runs": [
+  {
+   "title": "Lauf 10:46",
+   "started": "2026-11-30T10:46:50",
+   "steps": [
+    {
+     "t": "2026-11-30T10:46:50",
+     "text": "Lauf gestartet, neueste Regeln geladen",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:47:00",
+     "text": "Prüfe, ob jetzt gepostet werden darf",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:47:14",
+     "text": "Posten erlaubt – prüfe Vorrat und Browser-Verbindung",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:47:31",
+     "text": "Vorrat prüfen: 2 Shorts vom 28.11. sind ~46 h alt (> 36 h) – aussortieren",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:47:39",
+     "text": "Vorrat leer – suche Twitch-Clips der letzten 24 h",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:50:36",
+     "text": "Rendere 3 Kandidaten: Monte Unfallfrei, Monte Bitte nicht sterben, Niklas/Willy Trick",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:52:23",
+     "text": "24 h ohne 7+ (3 gerendert, verworfen) – suche letzte 7 Tage",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:53:57",
+     "text": "7 Tage: rendere Monte Mission-Fail und Aliens helfen Monte",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:55:34",
+     "text": "Fertig: Monte Backflip-Fail (Note 7) – lade über YouTube Studio hoch",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:58:43",
+     "text": "Gepostet (Weccpb6kYdI, öffentlich) – werte Zahlen aus",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T10:59:32",
+     "text": "Vorrat 0/2 – suche Clips der letzten 30 Tage",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T11:00:09",
+     "text": "30 Tage ohne 7+ – prüfe Top-Clips aller Zeiten",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T11:00:40",
+     "text": "Abschluss: Log, Dashboard",
+     "kind": "step"
+    },
+    {
+     "t": "2026-11-30T11:00:48",
+     "text": "Fertig",
+     "kind": "step"
+    }
+   ],
+   "finished": "2026-11-30T11:00:48",
+   "state": "ok",
+   "summary": "Gepostet: Monte Backflip-Fail (Weccpb6kYdI, Note 7) nach 61 h Pause; 2 alte Shorts verfallen, Vorrat 0 – nächster Lauf sucht weiter."
+  },
   {
    "title": "Lauf 14:09",
    "started": "2026-11-28T14:09:18",
@@ -957,75 +966,6 @@
    "finished": "2026-11-27T02:14:43",
    "state": "ok",
    "summary": "Kein Post (außerhalb 06–24 Uhr); 24 h + 7 Tage ohne Clip mit Note 8+, Vorrat 0; Festival-Story 1132 Aufrufe nach 12 h."
-  },
-  {
-   "title": "Lauf 00:09",
-   "started": "2026-11-27T00:09:17",
-   "steps": [
-    {
-     "t": "2026-11-27T00:09:17",
-     "text": "Lauf gestartet, neueste Regeln geladen",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:09:33",
-     "text": "Prüfe, ob gepostet werden darf",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:09:44",
-     "text": "Kein Post (außerhalb 06–24 Uhr). Hole Aufrufe aller Shorts",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:10:12",
-     "text": "Öffne Studio (StreamerclipsDE) für Studio-Werte",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:11:47",
-     "text": "Prüfe Vorrat",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:11:53",
-     "text": "Suche neue Twitch-Clips (24 h)",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:14:17",
-     "text": "24 h ohne Note 8+ – suche in den letzten 7 Tagen",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:14:57",
-     "text": "Sehe mir 2 Trymacs-Kandidaten im Bild an (Sportzigarette, Kann nicht mehr)",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:16:29",
-     "text": "Kein 8+ – suche 7 Tage mit mehr Clips pro Streamer",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:16:45",
-     "text": "Keine neuen Kandidaten – schreibe Erkenntnisse und Log",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:16:59",
-     "text": "Aktualisiere Dashboard",
-     "kind": "step"
-    },
-    {
-     "t": "2026-11-27T00:17:10",
-     "text": "Fertig",
-     "kind": "step"
-    }
-   ],
-   "finished": "2026-11-27T00:17:10",
-   "state": "ok",
-   "summary": "Kein Post (außerhalb 06–24 Uhr), Vorrat 0: kein Clip mit Note 8+ gefunden; Festival-Story bei 984 Aufrufen, Realtalk 0 nach 2 h"
   }
  ],
  "rules": {
@@ -1033,8 +973,8 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-30T11:00:40",
- "last_summary": "Kein Post – Claude in Chrome nicht verbunden; Vorrat 2 (Monte fährt fehlerfrei→Crash Note 8, Nicht sterben Note 7) bereit",
+ "updated": "2026-11-30T11:00:48",
+ "last_summary": "Gepostet: Monte Backflip-Fail (Weccpb6kYdI, Note 7) nach 61 h Pause; 2 alte Shorts verfallen, Vorrat 0 – nächster Lauf sucht weiter.",
  "channel": "kanal1",
  "check": {
   "t": "2026-11-30T10:47:04",
