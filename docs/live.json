@@ -18,6 +18,11 @@
     "t": "2026-11-30T10:47:14",
     "text": "Posten erlaubt – prüfe Vorrat und Browser-Verbindung",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-30T10:47:31",
+    "text": "Vorrat prüfen: 2 Shorts vom 28.11. sind ~46 h alt (> 36 h) – aussortieren",
+    "kind": "step"
    }
   ]
  },
@@ -983,7 +988,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-30T10:47:14",
+ "updated": "2026-11-30T10:47:31",
  "last_summary": "Kein Post – Claude in Chrome nicht verbunden; Vorrat 2 (Monte fährt fehlerfrei→Crash Note 8, Nicht sterben Note 7) bereit",
  "channel": "kanal1",
  "check": {
