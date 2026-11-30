@@ -38,6 +38,11 @@
     "t": "2026-11-30T10:52:23",
     "text": "24 h ohne 7+ (3 gerendert, verworfen) – suche letzte 7 Tage",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-30T10:53:57",
+    "text": "7 Tage: rendere Monte Mission-Fail und Aliens helfen Monte",
+    "kind": "step"
    }
   ]
  },
@@ -1003,7 +1008,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-30T10:52:23",
+ "updated": "2026-11-30T10:53:57",
  "last_summary": "Kein Post – Claude in Chrome nicht verbunden; Vorrat 2 (Monte fährt fehlerfrei→Crash Note 8, Nicht sterben Note 7) bereit",
  "channel": "kanal1",
  "check": {
