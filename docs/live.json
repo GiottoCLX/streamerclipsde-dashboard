@@ -58,6 +58,11 @@
     "t": "2026-11-30T10:59:32",
     "text": "Vorrat 0/2 – suche Clips der letzten 30 Tage",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-30T11:00:09",
+    "text": "30 Tage ohne 7+ – prüfe Top-Clips aller Zeiten",
+    "kind": "step"
    }
   ]
  },
@@ -1023,7 +1028,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-30T10:59:32",
+ "updated": "2026-11-30T11:00:09",
  "last_summary": "Kein Post – Claude in Chrome nicht verbunden; Vorrat 2 (Monte fährt fehlerfrei→Crash Note 8, Nicht sterben Note 7) bereit",
  "channel": "kanal1",
  "check": {
