@@ -53,6 +53,11 @@
     "t": "2026-11-30T10:58:43",
     "text": "Gepostet (Weccpb6kYdI, öffentlich) – werte Zahlen aus",
     "kind": "step"
+   },
+   {
+    "t": "2026-11-30T10:59:32",
+    "text": "Vorrat 0/2 – suche Clips der letzten 30 Tage",
+    "kind": "step"
    }
   ]
  },
@@ -1018,7 +1023,7 @@
   "date": "2026-11-27 11:41",
   "web": false
  },
- "updated": "2026-11-30T10:58:43",
+ "updated": "2026-11-30T10:59:32",
  "last_summary": "Kein Post – Claude in Chrome nicht verbunden; Vorrat 2 (Monte fährt fehlerfrei→Crash Note 8, Nicht sterben Note 7) bereit",
  "channel": "kanal1",
  "check": {
